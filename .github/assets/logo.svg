@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="t">
+  <title id="t">Solutions logo</title>
+  <rect width="256" height="256" rx="56" fill="#15803D"/>
+  <path d="M60 132l42 42 84-84" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="148" y="172" width="52" height="22" rx="4" fill="#FFFFFF"/>
+</svg>
